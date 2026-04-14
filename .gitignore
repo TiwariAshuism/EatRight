@@ -1,0 +1,30 @@
+# Android/IntelliJ
+*.iml
+.gradle
+**/build/
+!src/**/build/
+local.properties
+.idea/
+.DS_Store
+captures
+.externalNativeBuild
+.cxx
+
+# Kotlin
+.kotlin
+
+# iOS
+*.xcodeproj/*
+!*.xcodeproj/project.pbxproj
+!*.xcodeproj/xcshareddata/
+!*.xcodeproj/project.xcworkspace/
+!*.xcworkspace/contents.xcworkspacedata
+**/xcshareddata/WorkspaceSettings.xcsettings
+xcuserdata/
+DerivedData/
+
+# Node (if any)
+node_modules/
+
+# Logs
+*.log
